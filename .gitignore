@@ -1,0 +1,6 @@
+Coverpage.txt
+*.o
+CSftp
+/test
+.DS_Store
+*.log
